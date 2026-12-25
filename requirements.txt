@@ -1,0 +1,5 @@
+# Python 3.12
+torch==2.13.0
+numpy==2.4.4
+pyarrow==26.0.1
+tokenizers==0.22.2

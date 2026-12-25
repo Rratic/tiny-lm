@@ -1,0 +1,15 @@
+# Local tests, Python environments and caches
+/tests/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Datasets, experiment logs and checkpoints
+/data/
+/model/
+/runs/
+/results/
+*.pt
+*.log
